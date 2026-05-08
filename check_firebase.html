@@ -1,0 +1,23 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Firebase Check</title></head>
+<body style="font-family:Tahoma;background:#111;color:white;padding:25px">
+<h2>اختبار Firebase</h2>
+<div id="status">جاري الفحص...</div>
+<script src="firebase-config.js?v=14001"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
+<script src="firebase-service.js?v=14001"></script><script src="real-admin-sync.js?v=930000"></script>
+<script>
+setTimeout(async ()=>{
+ const el=document.getElementById('status');
+ try{
+   if(!window.HAS_FIREBASE) throw new Error(window.FIREBASE_ERROR || 'غير متصل');
+   await testFirebaseWrite();
+   el.innerHTML='✅ Firebase متصل والحفظ يعمل';
+   el.style.color='#22c55e';
+ }catch(e){
+   el.innerHTML='❌ فشل: '+e.message;
+   el.style.color='#ef4444';
+ }
+},800);
+</script><script src="ai-widget.js?v=15002"></script>
+</body></html>

@@ -1,0 +1,41 @@
+<!doctype html><html lang="ar" dir="rtl"><head>
+<link rel="preconnect" href="https://source.unsplash.com">
+<link rel="preconnect" href="https://images.unsplash.com">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title data-i18n="navAbout" data-ar="من نحن">من نحن</title><link rel="preload" href="style.css?v=theme-mobile-fix" as="style"><link rel="stylesheet" href="style.css?v=theme-mobile-fix"></head><body>
+<header class="hero" style="min-height:130px"><div class="container">
+<div class="mobile-app-header">
+  <div class="mobile-logo" id="mobileBrand">🍴 مطاعم الحسون</div>
+  <a class="mobile-cart" href="order.html">🛒<span class="badge" id="mobileCartCount">0</span></a>
+</div>
+
+<nav class="nav">
+  <div class="left-tools">
+    <button class="lang" id="langBtn" onclick="toggleLang()">عربي</button>
+    <a class="cart-top" href="order.html">🛒<span class="badge" id="cartCount">0</span></a>
+  </div>
+  <div class="links">
+    <a href="index.html" data-i18n="navHome" data-ar="الرئيسية">الرئيسية</a>
+    <a href="about.html" data-i18n="navAbout" data-ar="من نحن">من نحن</a>
+    <a href="history.html" data-i18n="navHistory" data-ar="نبذة">نبذة</a>
+    <a href="order.html" data-i18n="navOrder" data-ar="اطلب الآن">اطلب الآن</a>
+    <a href="feedback.html" data-i18n="navFeedback" data-ar="التقييم">التقييم</a>
+    <a href="location.html" data-i18n="navLocation" data-ar="موقعنا">موقعنا</a>
+  </div>
+  <div class="brand" id="brand"></div>
+</nav>
+</div></header>
+<main class="container page-main"><h2 class="title" data-i18n="navAbout" data-ar="من نحن">من نحن</h2><div class="info-box"><p id="aboutText"></p></div></main>
+<footer class="footer">© جميع الحقوق محفوظة - مطاعم الحسون</footer>
+<nav class="bottom-nav"><a class="active" href="index.html"><span>🏠</span data-i18n="navHome" data-ar="الرئيسية">الرئيسية</a><a class="" href="order.html"><span>🍽️</span data-i18n="navOrder" data-ar="الطلب">الطلب</a><a class="" href="history.html"><span>🖼️</span>نبذة</a><a class="" href="feedback.html"><span>⭐</span data-i18n="navFeedback" data-ar="التقييم">التقييم</a><a class="" href="location.html"><span>📍</span data-i18n="navLocation" data-ar="موقعنا">موقعنا</a></nav>
+
+<script src="data.js?v=ultra-fast"></script>
+<script src="firebase-config.js?v=ultra-fast"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
+<script src="firebase-service.js?v=ultra-fast"></script>
+<script src="real-admin-sync.js?v=ultra-fast"></script>
+<script src="app.js?v=theme-mobile-fix"></script>
+<script src="speed-fix.js?v=ultra-fast"></script>
+<script>document.addEventListener("DOMContentLoaded",()=>{ if(window.initAbout) window.initAbout(); });</script>
+<script src="ai-widget.js?v=assistant-visible"></script>
+</body></html>
